@@ -14,7 +14,7 @@ POST /login <br>
 GET /profiles : get a list of all profiles under the account <br>
 GET /profiles/:profileId: login under the profile specified by click <br>
 POST /profiles: add a new profile, within the limit of 5 per account <br>
-PUT /profiles/:profileId: edit details of a profile i.e. img, name <br>
+PUT /profiles/:profileId: edit details of a profile <br>
 DELETE /profiles/:profileId: delete a profile, including all info <br>
 
 ## Reviews
