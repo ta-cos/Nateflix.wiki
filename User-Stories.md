@@ -1,7 +1,7 @@
 ## Profiles
 ### As a current user, logged-in user...
 
-C: I want to be able to organize my families/friends streaming desires into their own profile.
+C: I want to be able to organize my families/friends streaming desires into their own profile. <br>
 R: I want my family members/friends to be able to see the profiles so they can choose the one that belongs to them.
 U: I want to be able to update my profiles should I make a typo or need to make changes.
 D: I want to be able to remove profiles that are no longer relevant.
