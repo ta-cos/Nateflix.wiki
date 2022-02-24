@@ -34,7 +34,7 @@ C: I want to be able to create ratings on a show/movie so I remember how i felt 
  * When hovering over a card it will show the option to rate with popcorn or tomato
  * the user will be able to click the icon that indicates their rating
 
-R: I want to be able to see what review i gave to a particular show/movie. <br>
+R: I want to be able to see what rating i gave to a particular show/movie. <br>
 
 **Acceptance Criteria**
  * The user will be able to view their previous rating indicated by color of icon the next time they view that card
